@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞越校园 · 3D 宣传片"
+  short_description: "从校园地图和照片规划立体建筑、穿门运镜、季节光影和配乐短片"
+  default_prompt: "用 $campus-cinematic 把这所学校做成一条带配乐的竖屏 3D 宣传片，先检查校园资料，再出样片。"

@@ -1,0 +1,34 @@
+{
+  "name":"云汀书院", "subtitle":"YUNTING   /   ACADEMY", "source":"虚构的滨水校园，全部尺寸为设计值", "seed":35,
+  "duration":12, "fps":30, "size":[720,1280], "bpm":120, "season":"spring",
+  "sites":[
+    {"id":"gate","type":"gate","xy":[0,0],"size":[32,4,10]},
+    {"id":"clock","type":"library","xy":[0,100],"size":[62,22,39],"tone":"#bc6550"},
+    {"id":"west","type":"hall","xy":[-49,46],"size":[57,18,17],"rotation":90},
+    {"id":"east","type":"hall","xy":[49,46],"size":[54,18,17],"rotation":-90},
+    {"id":"arts","type":"hall","xy":[-87,57],"size":[58,17,21],"rotation":90},
+    {"id":"science","type":"lab","xy":[96,108],"size":[70,23,22],"rotation":-23},
+    {"id":"water","type":"lake","xy":[108,37],"size":[76,88,0.3],"rotation":-15},
+    {"id":"track","type":"track","xy":[-151,69],"size":[83,148,0.3]},
+    {"id":"res1","type":"hall","xy":[-63,155],"size":[68,16,21]},
+    {"id":"res2","type":"hall","xy":[24,155],"size":[68,16,21]},
+    {"id":"res3","type":"hall","xy":[-63,193],"size":[68,16,21]},
+    {"id":"res4","type":"hall","xy":[24,193],"size":[68,16,21]}
+  ],
+  "roads":[
+    {"path":[[0,-58],[0,89]],"width":14,"avenue":true},
+    {"path":[[-212,-21],[160,-21]],"width":12},
+    {"path":[[-203,82],[63,82],[165,130]],"width":7},
+    {"path":[[-27,8],[-27,78]],"width":5},
+    {"path":[[27,8],[27,78]],"width":5},
+    {"path":[[-210,131],[153,131]],"width":8},
+    {"path":[[-105,-21],[-105,220]],"width":7},
+    {"path":[[65,-21],[65,223]],"width":7}
+  ],
+  "shots":[
+    {"move":"pass","at":"gate","toward":"clock","season":"spring","light":"morning"},
+    {"move":"orbit","at":"clock","angles":[-45,4],"distance":50,"season":"summer","light":"day"},
+    {"move":"orbit","at":"track","angles":[-64,-24],"distance":107,"height":[25,89],"season":"autumn","light":"sunset"},
+    {"move":"rise","at":"clock","season":"winter","light":"dusk"}
+  ]
+}

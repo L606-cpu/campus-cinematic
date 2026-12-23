@@ -1,0 +1,31 @@
+{
+  "name":"松岚大学","subtitle":"SONGLAN   /   UNIVERSITY","source":"虚构的山地校园，全部尺寸为设计值","seed":88,
+  "duration":12, "fps":30, "size":[720,1280], "bpm":120,"season":"autumn",
+  "sites":[
+    {"id":"entry","type":"gate","xy":[98,-27],"size":[40,5,12],"rotation":65,"style":"modern"},
+    {"id":"atrium","type":"lab","xy":[12,13],"size":[56,28,31],"rotation":65},
+    {"id":"theater","type":"hall","xy":[62,32],"size":[47,17,17],"rotation":65,"tone":"#e2c4a2"},
+    {"id":"lake","type":"lake","xy":[-1,-52],"size":[106,77,0.3],"rotation":-18},
+    {"id":"gym","type":"lab","xy":[-78,-75],"size":[40,31,15],"rotation":-18},
+    {"id":"ring","type":"track","xy":[-89,35],"size":[86,145,0.3],"rotation":10},
+    {"id":"med","type":"hall","xy":[-2,82],"size":[59,17,19],"rotation":18},
+    {"id":"north","type":"library","xy":[77,111],"size":[55,22,35],"rotation":24,"tone":"#c58962"},
+    {"id":"res","type":"hall","xy":[-1,115],"size":[52,15,15],"rotation":18},
+    {"id":"res2","type":"hall","xy":[-22,148],"size":[70,15,23],"rotation":18},
+    {"id":"res3","type":"hall","xy":[-79,127],"size":[54,15,20],"rotation":18}
+  ],
+  "roads":[
+    {"path":[[142,-47.5],[25,7]],"width":15,"avenue":true},
+    {"path":[[69,-89],[132,44]],"width":9},
+    {"path":[[-37,-12],[-31,51],[94,94]],"width":7},
+    {"path":[[-45,-105],[42,-106],[60,-51],[53,-15]],"width":6},
+    {"path":[[-100,102],[0,68],[110,16]],"width":8},
+    {"path":[[38,-4],[89,104]],"width":7}
+  ],
+  "shots":[
+    {"move":"pass","at":"entry","toward":"atrium","light":"sunset"},
+    {"move":"orbit","at":"lake","angles":[-43,14],"distance":65,"light":"morning"},
+    {"move":"orbit","at":"atrium","angles":[-22,33],"distance":56, "height":[18,39],"light":"day"},
+    {"move":"rise","at":"north","light":"sunset"}
+  ]
+}
